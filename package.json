@@ -1,0 +1,26 @@
+{
+  "name": "cortex-agent-bot",
+  "version": "1.0.0",
+  "description": "Custom Teams bot with OBO flow for Snowflake Cortex Agents",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc -w"
+  },
+  "dependencies": {
+    "botbuilder": "^4.23.0",
+    "botframework-connector": "^4.23.0",
+    "@azure/msal-node": "^2.16.0",
+    "express": "^4.21.0",
+    "eventsource-parser": "^3.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.0"
+  }
+}

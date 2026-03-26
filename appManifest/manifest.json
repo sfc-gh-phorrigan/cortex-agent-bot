@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "{{BOT_CLIENT_ID}}",
+  "developer": {
+    "name": "Your Organization",
+    "websiteUrl": "https://your-org.example.com",
+    "privacyUrl": "https://your-org.example.com/privacy",
+    "termsOfUseUrl": "https://your-org.example.com/terms"
+  },
+  "name": {
+    "short": "Cortex Agent",
+    "full": "Snowflake Cortex Agent"
+  },
+  "description": {
+    "short": "Query Snowflake data with natural language",
+    "full": "A custom Teams bot that connects to Snowflake Cortex Agents via the OAuth On-Behalf-Of flow, enabling natural language queries against structured and unstructured data."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#29B5E8",
+  "bots": [
+    {
+      "botId": "{{BOT_CLIENT_ID}}",
+      "scopes": ["personal", "team", "groupChat"],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "webApplicationInfo": {
+    "id": "{{BOT_CLIENT_ID}}",
+    "resource": "{{SNOWFLAKE_OAUTH_RESOURCE_URI}}"
+  },
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": [
+    "{{APP_SERVICE_DOMAIN}}"
+  ]
+}
