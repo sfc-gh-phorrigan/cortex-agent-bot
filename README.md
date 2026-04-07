@@ -3,6 +3,7 @@
 A custom Microsoft Teams bot that connects to Snowflake Cortex Agents using the OAuth 2.0 On-Behalf-Of (OBO) flow. Users ask natural language questions in Teams and get answers powered by Cortex Analyst (structured data) and Cortex Search (unstructured data).
 
 ## Architecture
+<img width="1875" height="1144" alt="image" src="https://github.com/user-attachments/assets/6d0e5753-8ee9-413b-9eb4-890821026635" />
 
 ```
 User (Teams)
